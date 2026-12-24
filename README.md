@@ -21,8 +21,11 @@ DrissionPage 是一个基于 python 的网页自动化工具。
 <table>
 <tr>
 <td>
-  <a href="https://mooproxy.net/?utm_source=drissionpage"><img src="https://drissionpage.cn/img/mooproxy.jpeg"/></a><br/>
-<a href="https://mooproxy.net/?utm_source=drissionpage">Mooproxy 全球住宅代理 IP｜海量优质 IP 池，拥有1亿优质住宅IP资源，一手自营IP池，低至 0.2 U/GB｜注册即送 500M 免费流量，先体验，好用再买｜流量永久有效，不限使用时间，大规模 IP 池、低门槛体验、长期有效流量，让代理预算真正花在业务上！</a>
+  <a href="https://proxy302.com/?utm_source=drissionpage_sponsor"><img src="https://browser302.com/assets/sponsors/drissionpage-banner-1500x223.png?v=2"/></a><br/>
+Proxy302 × Browser302 — 纯净独享静态/动态住宅 IP（195+ 国家原生家宽，$0.7/GB 起）+ 免装本机 Chrome 的云端 C++ 反检测浏览器
+                                    <br/>（一行 CDP 地址直连 DrissionPage，0 Runtime.enable 泄漏，开发者首月 $5）。
+                                     <br/> [<a href="https://proxy302.com/?utm_source=drissionpage_sponsor" target="_blank">主页</a>]
+                                    [<a href="https://browser302.com/christmas-launch/?utm_source=drissionpage_sponsor" target="_blank">云端反检测浏览器活动</a>]</a>
   </td>
 </tr>
   
